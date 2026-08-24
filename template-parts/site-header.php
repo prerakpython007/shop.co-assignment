@@ -33,14 +33,14 @@ $user_icon = get_field( 'user_icon', $home_id );
         </nav>
 
         <div class="site-header__search" id="mobileSearch">
-            <img class="site-header__search-icon" src="http://shopco.local/wp-content/uploads/2026/08/search.png" alt="">
+            <img class="site-header__search-icon" src="/wp-content/uploads/2026/08/search.png" alt="">
             <input type="text" placeholder="Search for products...">
         </div>
     </div>
 
     <div class="site-header__icons">
         <button class="site-header__icon" id="searchToggle" aria-label="Search" aria-expanded="false">
-            <img src="http://shopco.local/wp-content/uploads/2026/08/search.png" alt="Search">
+            <img src="/wp-content/uploads/2026/08/search.png" alt="Search">
         </button>
 
         <a href="#" class="site-header__icon" aria-label="Cart">
