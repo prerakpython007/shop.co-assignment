@@ -63,6 +63,17 @@ $products = new WP_Query( $args );
                 </div>
             <?php endwhile; ?>
         </div>
+        <div class="new-arrivals__scroll-hint">
+            <span>Swipe</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 12h14M13 6l6 6-6 6"/>
+            </svg>
+        </div>
+        <div class="new-arrivals__footer">
+            <a href="<?php echo esc_url( get_post_type_archive_link( 'product' ) ); ?>" class="new-arrivals__view-more">
+                View more
+            </a>
+        </div>
     <?php else : ?>
         <p style="padding: 20px; text-align: center; color: #999;">No products found.</p>
     <?php endif; ?>
