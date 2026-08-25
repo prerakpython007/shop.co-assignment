@@ -33,8 +33,8 @@ $user_icon = get_field( 'user_icon', $home_id );
         </nav>
 
         <div class="site-header__search" id="mobileSearch">
-            <img class="site-header__search-icon" src="/wp-content/uploads/2026/08/search.png" alt="">
-            <input type="text" placeholder="Search for products...">
+            <input type="text" class="shopco-search-input" placeholder="Search for products..." autocomplete="off">
+            <div class="shopco-search-results" id="searchResults"></div>
         </div>
     </div>
 

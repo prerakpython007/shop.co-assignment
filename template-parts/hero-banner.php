@@ -12,7 +12,7 @@ $stat_3 = get_field( 'stat_3' );
 $title_3 = get_field( 'title_3' );
 ?>
 
-<section class="hero-banner">
+<section class="hero-banner" id="hero-banner">
     <div class="hero-banner__content">
         <?php if ( $heading ) : ?>
             <h1 class="hero-banner__heading"><?php echo esc_html( $heading ); ?></h1>
